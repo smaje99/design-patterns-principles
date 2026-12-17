@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Patterns Principles"
+  short_description: "Cross-language design review guidance"
+  default_prompt: "Use $design-patterns-principles to review this design and recommend the smallest justified pattern set."
