@@ -4,7 +4,7 @@ Codex skill for language-agnostic software design and architecture reviews. It h
 
 ## Current version
 
-`1.1.0` — see [CHANGELOG.md](CHANGELOG.md).
+`1.0.0` — see [CHANGELOG.md](CHANGELOG.md).
 
 ## Contents
 
